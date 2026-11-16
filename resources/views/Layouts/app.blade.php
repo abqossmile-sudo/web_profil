@@ -93,7 +93,7 @@
             border-radius: 25px;
             font-weight: 600;
         }
-
+        
         .btn:hover {
             background: #1459cf;
         }
@@ -163,6 +163,106 @@
             color: #d4e6ff;
             font-size: 14px;
         }
+
+        
+        /* Pembungkus capsule */
+        .profile-list {
+            max-width: 750px;
+            margin: 0 auto;
+
+            display: flex;
+            flex-direction: column;
+            gap: 22px;
+        }
+
+        /* Bentuk capsule */
+        .profile-capsule {
+            width: 85%;
+            min-height: 90px;
+            padding: 12px 25px;
+
+            display: flex;
+            align-items: center;
+            gap: 20px;
+
+            background: #ffffff;
+            border: 1px solid #e5ecf5;
+            border-radius: 60px;
+
+            box-shadow: 0 5px 15px rgba(0,0,0,0.06);
+
+            transition: all 0.3s ease;
+        }
+
+        /* Posisi zigzag */
+        .profile-capsule:nth-child(odd) {
+            align-self: flex-start;
+        }
+
+        .profile-capsule:nth-child(even) {
+            align-self: flex-end;
+        }
+
+        /* Efek hover */
+        .profile-capsule:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+        }
+
+        /* Ikon */
+        .capsule-icon {
+            width: 58px;
+            height: 58px;
+            min-width: 58px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            border-radius: 50%;
+            color: black;
+            font-size: 25px;
+        }
+
+        /* Teks */
+        .capsule-info small {
+            display: block;
+            color: #8793a5;
+            font-size: 13px;
+        }
+
+        .capsule-info h5 {
+            color: #174b91;
+            font-weight: 700;
+            font-size: 16px;
+            margin: 4px 0 0;
+        }
+
+        /* Tampilan HP */
+        @media (max-width: 576px) {
+            .profile-list {
+                padding: 0 8px;
+            }
+
+            .profile-capsule {
+                width: 95%;
+                min-height: 80px;
+                padding: 10px 15px;
+                gap: 12px;
+            }
+
+            .capsule-icon {
+                width: 48px;
+                height: 48px;
+                min-width: 48px;
+                font-size: 21px;
+            }
+
+            .capsule-info h5 {
+                font-size: 13px;
+            }
+        }
+
 
         
         /* Hero dengan gambar laptop */

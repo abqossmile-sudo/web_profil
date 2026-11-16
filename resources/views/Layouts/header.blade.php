@@ -16,8 +16,8 @@
             Data Diri
         </a>
 
-        <a href="{{ route('Aktivitas') }}"
-           class="{{ request()->routeIs('Aktivitas') ? 'active' : '' }}">
+        <a href="{{ route('aktivitas.index') }}"
+           class="{{ request()->routeIs('aktivitas') ? 'active' : '' }}">
             Aktivitas
         </a>
 
