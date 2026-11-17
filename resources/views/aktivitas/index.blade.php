@@ -28,11 +28,12 @@
                             <td>{{ $item->tanggal }}</td>
                             <td>{{ $item->status ? 'Selesai' : 'Belum Selesai' }}</td>
                             <td>
-                                <a href="{{ route('aktivitas.edit', $item->id) }}" class="btn btn-warning">Edit</a>
+                                <button type="button" class="btn btn-warning btn-sama" onclick="window.location.href='{{ route('aktivitas.edit', $item->id) }}'">Edit</button>
+
                                 <form action="{{ route('aktivitas.destroy', $item->id) }}" method="POST" style="display: inline-block;">
                                     @csrf
                                     @method('DELETE')
-                                    <button type="submit" class="btn btn-danger" onclick="return confirm('Apakah Anda yakin ingin menghapus aktivitas ini?')">Hapus</button>
+                                    <button type="submit" class="btn btn-danger btn-sama" onclick="return confirm('Apakah Anda yakin ingin menghapus aktivitas ini?')">Hapus</button>
                                 </form>
                             </td>
                         </tr>

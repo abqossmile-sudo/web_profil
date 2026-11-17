@@ -97,6 +97,12 @@
         .btn:hover {
             background: #1459cf;
         }
+        .btn-sama {
+            min-width: 90px; 
+            height: 50px;
+            font-size: 14px;
+            text-align: center;
+        }
 
         main {
             width: min(1100px, 92%);
