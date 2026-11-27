@@ -112,6 +112,7 @@
             <li><a href="#" class="active">📊 Dashboard</a></li>
             <li><a href="{{ route('aktivitas.index') }}">📋 Kelola Aktivitas</a></li>
             <li><a href="{{ route('Beranda') }}" target="_blank">🌐 Lihat Website</a></li>
+            <li><a href="{{ route('admin.users.index') }}">👥 Kelola User</a></li>
         </ul>
     </div>
 

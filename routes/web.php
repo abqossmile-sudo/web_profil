@@ -8,6 +8,7 @@ use App\Http\Controllers\Kontak;
 use App\Http\Controllers\Ai;
 use App\Http\Controllers\Admin\Auth\LoginController;
 use App\Http\Controllers\Admin\DashboardController;
+use App\Http\Controllers\Admin\UserController;
 
 
 // Amin Routes
@@ -17,6 +18,12 @@ Route::prefix('admin')->name('admin.')->group(function () {
     Route::post('/logout', [LoginController::class, 'logout'])->name('logout');
     Route::middleware(['auth','is_admin'])->group(function () {
         Route::get('/dashboard', [DashboardController::class, 'index'])->name('dashboard');
+        Route::resource('users', App\Http\Controllers\Admin\UserController::class)
+        ->name('index', 'users.index')
+        ->name('create', 'users.create')
+        ->name('store', 'users.store')
+        ->name('update', 'users.update')
+        ->name('destroy', 'users.destroy');
     });
 });
 // Rute Halaman Utama & Lainnya
